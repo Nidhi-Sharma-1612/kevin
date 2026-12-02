@@ -17,6 +17,8 @@ import FeaturedPropertyTile from "@/components/FeaturedPropertyTile";
 import FaqAccordion from "@/components/FaqAccordion";
 import TestimonialCard from "@/components/TestimonialCard";
 import CtaSection from "@/components/CtaSection";
+import VideoToursSection from "@/components/VideoToursSection";
+import { getVideoTours, homepageTours, homepageToursText } from "@/lib/video-tours";
 import Reveal from "@/components/Reveal";
 import { RevealGroup, RevealItem } from "@/components/RevealGroup";
 import { getAllProperties } from "@/lib/properties";
@@ -106,11 +108,12 @@ const FALLBACK_TESTIMONIALS = [
 ];
 
 export default async function Home() {
-  const [properties, sections, cmsFaqs, settings] = await Promise.all([
+  const [properties, sections, cmsFaqs, settings, videoTours] = await Promise.all([
     getAllProperties(),
     getPageSections("home"),
     getCmsFaqs(),
     getSiteSettings(),
+    getVideoTours(),
   ]);
   const hero = sections.hero ?? {};
   const welcome = sections.welcome ?? {};
@@ -122,6 +125,14 @@ export default async function Home() {
   const cta = sections.cta ?? {};
 
   const featured = properties.slice(0, 6);
+  const tourCards = homepageTours(videoTours, properties).map(({ property, videoId }) => ({
+    videoId,
+    slug: property.slug,
+    title: property.title,
+    neighborhood: property.neighborhood,
+    image: property.image,
+  }));
+  const tourText = homepageToursText(videoTours);
   const neighborhoodCount = new Set(properties.map((p) => p.neighborhood)).size;
   const maxGuests = Math.max(1, ...properties.map((p) => p.guests));
   const decorativeImages = pickDecorativeImages(properties);
@@ -306,6 +317,10 @@ export default async function Home() {
           </RevealGroup>
         </div>
       </section>
+
+      {/* Video tours — copy and which apartments appear are set on the
+          admin panel's "video-tours" page. */}
+      {tourCards.length > 0 && <VideoToursSection {...tourText} tours={tourCards} />}
 
       {/* Comfort & Convenience */}
       <section className="py-20">

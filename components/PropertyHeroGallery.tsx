@@ -2,8 +2,9 @@
 
 import Image from "next/image";
 import { AnimatePresence, motion } from "framer-motion";
-import { ChevronLeft, ChevronRight, Grid2x2, X } from "lucide-react";
+import { ChevronLeft, ChevronRight, Grid2x2, Play, X } from "lucide-react";
 import { useEffect, useState } from "react";
+import VideoLightbox from "./VideoLightbox";
 
 function Lightbox({
   images,
@@ -124,32 +125,62 @@ function Lightbox({
 // right, with a "show all photos" affordance so every photo Lodgify returns
 // (a listing can easily have 30-40) is actually reachable, not just the
 // first 3. Any photo in the grid opens the full lightbox at that index.
+// `videoId` (a YouTube id) adds a "Watch video tour" button to the bottom
+// left of the main photo, mirroring "Show all photos" on the right. The
+// button sits beside the photo's own button rather than inside it, since a
+// button can't contain another button.
 export default function PropertyHeroGallery({
   images,
   alt,
+  videoId = null,
 }: {
   images: string[];
   alt: string;
+  videoId?: string | null;
 }) {
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
+  const [videoOpen, setVideoOpen] = useState(false);
+
+  const videoButton = videoId && (
+    <button
+      type="button"
+      onClick={() => setVideoOpen(true)}
+      className="absolute bottom-3 left-3 z-10 flex items-center gap-2 rounded-full bg-white/95 px-4 py-2 text-sm font-semibold text-ink-800 shadow-soft transition-colors hover:bg-white"
+    >
+      <Play size={14} className="fill-current text-amber-500" />
+      Watch video tour
+    </button>
+  );
+
+  const videoLightbox = videoId && videoOpen && (
+    <VideoLightbox
+      videoId={videoId}
+      title={`${alt} — video tour`}
+      onClose={() => setVideoOpen(false)}
+    />
+  );
 
   if (images.length < 3) {
     return (
       <>
-        <button
-          type="button"
-          onClick={() => images[0] && setLightboxIndex(0)}
-          className="relative block h-72 w-full overflow-hidden rounded-2xl shadow-soft sm:h-[28rem] lg:rounded-3xl"
-        >
-          <Image
-            src={images[0]}
-            alt={alt}
-            fill
-            sizes="(max-width: 1024px) 100vw, 1200px"
-            className="object-cover"
-            priority
-          />
-        </button>
+        <div className="relative h-72 w-full overflow-hidden rounded-2xl shadow-soft sm:h-[28rem] lg:rounded-3xl">
+          <button
+            type="button"
+            onClick={() => images[0] && setLightboxIndex(0)}
+            className="absolute inset-0"
+          >
+            <Image
+              src={images[0]}
+              alt={alt}
+              fill
+              sizes="(max-width: 1024px) 100vw, 1200px"
+              className="object-cover"
+              priority
+            />
+          </button>
+          {videoButton}
+        </div>
+        {videoLightbox}
         {lightboxIndex !== null && (
           <AnimatePresence>
             <Lightbox
@@ -169,20 +200,23 @@ export default function PropertyHeroGallery({
   return (
     <>
       <div className="relative grid grid-cols-2 grid-rows-2 gap-3 overflow-hidden rounded-2xl lg:h-[32rem] lg:rounded-3xl">
-        <button
-          type="button"
-          onClick={() => setLightboxIndex(0)}
-          className="relative col-span-2 row-span-2 h-72 sm:h-96 lg:col-span-1 lg:h-full"
-        >
-          <Image
-            src={primary}
-            alt={alt}
-            fill
-            sizes="(max-width: 1024px) 100vw, 700px"
-            className="object-cover"
-            priority
-          />
-        </button>
+        <div className="relative col-span-2 row-span-2 h-72 sm:h-96 lg:col-span-1 lg:h-full">
+          <button
+            type="button"
+            onClick={() => setLightboxIndex(0)}
+            className="absolute inset-0"
+          >
+            <Image
+              src={primary}
+              alt={alt}
+              fill
+              sizes="(max-width: 1024px) 100vw, 700px"
+              className="object-cover"
+              priority
+            />
+          </button>
+          {videoButton}
+        </div>
 
         <button
           type="button"
@@ -239,6 +273,8 @@ export default function PropertyHeroGallery({
           Show all {images.length} photos
         </button>
       )}
+
+      {videoLightbox}
 
       {lightboxIndex !== null && (
         <AnimatePresence>

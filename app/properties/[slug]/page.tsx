@@ -31,6 +31,7 @@ import ExpandableDescription from "@/components/ExpandableDescription";
 import MobileBookNowBar from "@/components/MobileBookNowBar";
 import PropertyCard from "@/components/PropertyCard";
 import PropertyHeroGallery from "@/components/PropertyHeroGallery";
+import { getVideoTours } from "@/lib/video-tours";
 import PropertyLocationMap from "@/components/PropertyLocationMap";
 import { getAllProperties, getPropertyPolicy, type Amenity } from "@/lib/properties";
 import { fromISODate } from "@/lib/date-utils";
@@ -65,9 +66,10 @@ export default async function PropertyDetailPage({
 }) {
   const { slug } = await params;
   const search = await searchParams;
-  const [properties, sections] = await Promise.all([
+  const [properties, sections, videoTours] = await Promise.all([
     getAllProperties(),
     getPageSections("properties"),
+    getVideoTours(),
   ]);
   const t = sections.detail ?? {};
   const property = properties.find((p) => p.slug === slug);
@@ -105,7 +107,11 @@ export default async function PropertyDetailPage({
       </div>
 
       <div className="mx-auto mt-4 max-w-7xl px-5 sm:px-8">
-        <PropertyHeroGallery images={property.images} alt={property.title} />
+        <PropertyHeroGallery
+          images={property.images}
+          alt={property.title}
+          videoId={videoTours.byPropertyId.get(property.lodgifyId) ?? null}
+        />
       </div>
 
       <div className="mx-auto max-w-7xl px-5 py-10 sm:px-8">

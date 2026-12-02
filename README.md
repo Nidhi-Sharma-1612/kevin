@@ -101,6 +101,13 @@ lib/
   Translate leaves them alone; the language switcher sends visitors to the
   matching page instead. The contact form submits nothing — it opens
   WhatsApp with a drafted message, on a different number per language.
+- **Video tours** — YouTube links per apartment live on the admin panel's
+  `video-tours` page (one row per apartment, keyed by Lodgify id;
+  `lib/video-tours.ts`). An apartment with a link gets a "Watch video tour"
+  button on its gallery, and rows marked `homepage: yes` (up to 6; until any
+  are marked, the first 6 apartments with a video) fill the homepage "Video
+  tours" section. Videos play in an overlay from `youtube-nocookie.com` with
+  `rel=0`, and nothing from YouTube loads until a visitor clicks.
 - **Responsive** — audited at mobile (375px), tablet portrait/landscape
   (768–1024px), and laptop+ (1280px+) breakpoints.
 
