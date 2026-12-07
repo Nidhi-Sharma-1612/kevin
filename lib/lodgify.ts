@@ -69,7 +69,7 @@ async function lodgifyFetch<T>(
       "Accept-Language": "en",
     },
     ...(options?.revalidateSeconds !== undefined
-      ? { next: { revalidate: options.revalidateSeconds } }
+      ? { next: { revalidate: options.revalidateSeconds, tags: ["lodgify"] } }
       : { cache: "no-store" }),
   });
   if (!res.ok) {
