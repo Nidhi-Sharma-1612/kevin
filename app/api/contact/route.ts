@@ -1,19 +1,11 @@
 import { NextRequest, NextResponse } from "next/server";
 import {
   conciergeEmail,
+  escapeHtml,
   MissingConfigError,
   senderEmail,
   smtpTransport,
 } from "@/lib/mailer";
-
-function escapeHtml(value: string): string {
-  return value
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;")
-    .replace(/'/g, "&#39;");
-}
 
 export async function POST(req: NextRequest) {
   const body = await req.json().catch(() => null);

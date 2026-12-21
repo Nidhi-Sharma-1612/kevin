@@ -4,7 +4,9 @@ import { Fraunces, Inter } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import CookieConsent from "@/components/CookieConsent";
 import { getPageSections, getSiteSettings, str, strList } from "@/lib/cms";
+import { SITE_URL } from "@/lib/site-url";
 
 const fraunces = Fraunces({
   variable: "--font-fraunces",
@@ -16,8 +18,6 @@ const inter = Inter({
   variable: "--font-inter",
   subsets: ["latin"],
 });
-
-const LIVE_SITE_URL = "https://lcdsol.com";
 
 const FALLBACK_TITLE = "La Conciergerie Del Sol | Torremolinos Vacation Rentals";
 const FALLBACK_DESCRIPTION =
@@ -32,7 +32,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     // Resolves relative URLs in metadata (og:image, canonical, hreflang) to
     // the live site rather than localhost.
-    metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || LIVE_SITE_URL),
+    metadataBase: new URL(SITE_URL),
     title,
     description,
     openGraph: {
@@ -95,6 +95,7 @@ export default async function RootLayout({
           {children}
         </main>
         <Footer language={initialLanguage} />
+        <CookieConsent />
       </body>
     </html>
   );

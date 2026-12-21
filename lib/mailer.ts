@@ -40,6 +40,15 @@ export async function conciergeEmail(): Promise<string> {
   return settings?.email || FALLBACK_TO_EMAIL;
 }
 
+export function escapeHtml(value: string): string {
+  return value
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
 export function senderEmail(): string | undefined {
   return process.env.SMTP_FROM || process.env.SMTP_USER;
 }

@@ -152,6 +152,19 @@ Next's fetch cache to stay well under Lodgify's rate limit):**
 
 ## Integrations
 
+- **Owner estimate form** — `/api/owner-estimate` takes the owner landing
+  pages' estimate requests (fields per the client's brief: `nom`,
+  `telephone`, `email`, `ville`, `type`, `licence`, `langue`, `message`,
+  `rgpd`, plus `lang` = fr/es/en and a `website` honeypot). It emails
+  `contact@lcdsol.com` ("Estimate request – Name (FR page)") and sends the
+  visitor a confirmation in the page's language. The landing pages
+  themselves are still to be built; call `trackLead()` from
+  `lib/analytics.ts` on a successful submit.
+- **Analytics & cookies** — Meta pixel and Google Analytics load only after
+  the visitor accepts cookies (`components/CookieConsent.tsx`); the footer's
+  "Cookie settings" link reopens the choice. Both are off, with no banner,
+  until `NEXT_PUBLIC_META_PIXEL_ID` / `NEXT_PUBLIC_GA_ID` are set.
+- **Sitemap** — `app/sitemap.ts` (refreshed hourly) and `app/robots.ts`.
 - **Lodgify** — `lib/lodgify.ts` is a server-only client (never imported
   from a Client Component) that calls Lodgify API v2 using a single API key
   (`LODGIFY_API_KEY`, header `X-ApiKey` — this account has no OAuth

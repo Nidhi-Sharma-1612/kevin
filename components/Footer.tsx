@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Mail, MapPin, MessageCircle, Phone } from "lucide-react";
+import CookieSettingsButton from "./CookieSettingsButton";
 import { InstagramIcon } from "./InstagramIcon";
 import Logo from "./Logo";
 import { getPageSections, getSiteSettings, str, strList } from "@/lib/cms";
@@ -153,6 +154,7 @@ export default async function Footer({ language }: { language: string }) {
           <p>
             © {new Date().getFullYear()} {copyrightName}.{" "}
             {str(footer, "copyrightNote", "All rights reserved. · Andalusia, Spain")}
+            <CookieSettingsButton className="ml-3 underline underline-offset-2 hover:text-amber-300" />
           </p>
           <div className="flex items-center gap-1.5">
             <span>Design and developed by</span>
