@@ -128,7 +128,7 @@ export default function OwnerLandingPage({ lang }: { lang: OwnerLang }) {
           header is hidden on these pages). Below xl, the section links move
           to a second, horizontally scrollable row. */}
       <header className="sticky top-0 z-40 border-b border-[#E6E9EB] bg-white">
-        <div className="mx-auto flex max-w-[1200px] flex-wrap items-center gap-x-4 gap-y-2 px-6 py-3">
+        <div className="mx-auto flex max-w-[1200px] flex-wrap items-center gap-x-4 gap-y-2 px-6 py-3 xl:gap-x-10">
           <a href="#top" className="flex items-center gap-3 no-underline">
             <Image
               src={`${IMG}logo-la-conciergerie-del-sol.png`}
@@ -147,7 +147,8 @@ export default function OwnerLandingPage({ lang }: { lang: OwnerLang }) {
           </a>
           <nav
             aria-label={{ fr: "Sections de la page", es: "Secciones de la página", en: "Page sections" }[lang]}
-            className="order-last -mx-1 flex w-full items-center gap-[22px] overflow-x-auto px-1 pb-1 text-[15px] font-semibold whitespace-nowrap xl:order-none xl:ml-auto xl:w-auto xl:overflow-visible xl:pb-0"
+            // On xl, centred in the space between the logo and the buttons.
+            className="order-last -mx-1 flex w-full items-center gap-[22px] overflow-x-auto px-1 pb-1 text-[15px] font-semibold whitespace-nowrap xl:order-none xl:mx-auto xl:w-auto xl:overflow-visible xl:pb-0"
           >
             {sectionLinks.map((link) => (
               <a key={link.href} href={link.href} className="text-owner-ink no-underline hover:text-black">
@@ -155,7 +156,7 @@ export default function OwnerLandingPage({ lang }: { lang: OwnerLang }) {
               </a>
             ))}
           </nav>
-          <div className="ml-auto flex items-center gap-3 xl:ml-0">
+          <div className="ml-auto flex items-center gap-4 xl:ml-0">
             {/* Discreet language switch: each language is its own page. */}
             <div
               aria-label={{ fr: "Langue", es: "Idioma", en: "Language" }[lang]}
