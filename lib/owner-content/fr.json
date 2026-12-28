@@ -1,0 +1,656 @@
+{
+  "lang": "fr",
+  "meta": {
+    "title": "Gestion de location saisonnière à Torremolinos – Propriétaires | La Conciergerie Del Sol"
+  },
+  "nav": [
+    {
+      "href": "#distingue",
+      "label": "Pourquoi nous"
+    },
+    {
+      "href": "#reservations",
+      "label": "Réservations"
+    },
+    {
+      "href": "#voyageurs",
+      "label": "Voyageurs"
+    },
+    {
+      "href": "#checkin",
+      "label": "Check-in"
+    },
+    {
+      "href": "#entretien",
+      "label": "Entretien"
+    },
+    {
+      "href": "#faq",
+      "label": "FAQ"
+    },
+    {
+      "href": "#contact",
+      "label": "Contactez-nous"
+    }
+  ],
+  "hero": {
+    "videoLabel": "Vidéo de présentation : louez votre bien, nous nous occupons de tout",
+    "title": "Gestion de locations de vacances à Torremolinos",
+    "primaryCta": "Confiez-nous votre bien",
+    "secondaryCta": "Pourquoi nous choisir"
+  },
+  "distingue": {
+    "eyebrow": "Pourquoi nous plutôt qu'un autre",
+    "title": "Ce qui nous distingue",
+    "stat": {
+      "value": "+35",
+      "label": "appartements gérés",
+      "text": "Un savoir-faire éprouvé, logement après logement, à Torremolinos."
+    },
+    "cards": [
+      {
+        "title": "Check-in en personne",
+        "paragraphs": [
+          "Chaque voyageur est accueilli par notre équipe, qui lui fait visiter le logement et lui remet les clés. **Aucune boîte à clés : vos clés ne sont jamais laissées dans la rue.**"
+        ],
+        "items": []
+      },
+      {
+        "title": "Notre propre laverie",
+        "paragraphs": [
+          "Draps et serviettes lavés dans nos locaux : une qualité contrôlée et du linge toujours disponible."
+        ],
+        "items": []
+      },
+      {
+        "title": "Une application pour les propriétaires",
+        "paragraphs": [
+          "Calendrier, réservations et prix de votre bien, en temps réel, sur votre téléphone."
+        ],
+        "items": []
+      },
+      {
+        "title": "Une équipe locale",
+        "paragraphs": [
+          "Notre agence est en plein centre de Torremolinos : nous sommes sur place, pour vous et pour vos voyageurs. Nous échangeons avec vous et avec vos voyageurs dans leur langue, avant, pendant et après le séjour.",
+          "**Passez nous voir à l'agence** : avenue Isabel Manoja 6, Torremolinos, du lundi au vendredi de 11 h à 20 h."
+        ],
+        "items": []
+      },
+      {
+        "title": "Superhost Airbnb",
+        "paragraphs": [
+          "Un statut réservé aux hôtes les mieux notés, qui rassure les voyageurs au moment de réserver."
+        ],
+        "items": [
+          "**4,88/5** de note globale sur Airbnb",
+          "**87,5 %** d'évaluations 5 étoiles",
+          "**Sur Booking.com** : plusieurs logements récompensés par les Traveller Review Awards 2026 et membres du Programme Partenaires Préférés."
+        ]
+      },
+      {
+        "title": "Relation directe",
+        "paragraphs": [
+          "Vous gardez le contrôle de vos revenus"
+        ],
+        "items": [
+          "Un interlocuteur dédié qui connaît parfaitement votre bien.",
+          "**Une application mobile dédiée** : suivez en temps réel le calendrier de votre appartement et consultez vos réservations.",
+          "**Un point régulier** : chaque mois, un récapitulatif de vos réservations et de vos revenus."
+        ]
+      },
+      {
+        "title": "Transparence",
+        "paragraphs": [],
+        "items": [
+          "Vos revenus locatifs sont versés directement sur votre compte bancaire par Airbnb, Booking.com et les autres plateformes.",
+          "Un contrat simple d'un mois, renouvelable, sans engagement à long terme.",
+          "**Pas de frais cachés** : aucun frais d'entrée, aucune mauvaise surprise sur votre facture."
+        ]
+      }
+    ]
+  },
+  "gestion": {
+    "title": "Service de Gestion Intégrale",
+    "questions": [
+      "Vous souhaitez louer votre logement en courte durée, mais vous ne savez pas par où commencer ?",
+      "Vous manquez de temps pour gérer toutes les démarches ?",
+      "Vous souhaitez optimiser la rentabilité de votre bien sans être submergé par des tâches chronophages ?"
+    ],
+    "paragraphs": [
+      "**La Conciergerie Del Sol prend en charge l'intégralité de la gestion.** Nous veillons sur votre bien, accompagnons vos voyageurs et maximisons vos revenus.",
+      "Grâce à notre expertise et à notre réactivité, vos voyageurs vivent une expérience de qualité, et vous profitez pleinement des avantages financiers de votre location."
+    ],
+    "pillars": [
+      {
+        "href": "#reservations",
+        "number": "01",
+        "title": "Les Réservations",
+        "text": "Nos procédures pour optimiser la location de votre bien"
+      },
+      {
+        "href": "#voyageurs",
+        "number": "02",
+        "title": "Les Voyageurs",
+        "text": "Notre présence auprès des voyageurs"
+      },
+      {
+        "href": "#checkin",
+        "number": "03",
+        "title": "Les Check-in",
+        "text": "L'accueil personnalisé que nous offrons aux voyageurs"
+      },
+      {
+        "href": "#entretien",
+        "number": "04",
+        "title": "L'Entretien",
+        "text": "Une équipe professionnelle et méticuleuse"
+      }
+    ]
+  },
+  "reservations": {
+    "title": "01 · Les Réservations",
+    "intro": "Optimisation et visibilité maximale : nous prenons en charge chaque étape, de la mise en valeur de votre bien à la gestion des réservations.",
+    "photos": {
+      "title": "Les prises de vue professionnelles",
+      "text": "Des photos de qualité mettent en valeur les atouts de votre bien, transmettent l'ambiance du lieu et attirent l'attention des voyageurs. Bien éclairées, nettes et authentiques, elles rassurent sur la réalité de l'appartement et font souvent toute la différence pour décrocher une réservation.",
+      "images": [
+        {
+          "src": "photo-private-pool.jpg",
+          "alt": "Piscine privée et terrasse d'un appartement géré"
+        },
+        {
+          "src": "photo-living-room.jpg",
+          "alt": "Salon lumineux d'un appartement géré"
+        },
+        {
+          "src": "photo-bedroom.jpg",
+          "alt": "Chambre d'un appartement géré, linge et serviettes prêts"
+        },
+        {
+          "src": "photo-kitchen.jpg",
+          "alt": "Cuisine ouverte d'un appartement géré"
+        }
+      ]
+    },
+    "listing": {
+      "image": {
+        "src": "listing-visual-oasis.jpg",
+        "alt": "Exemple de visuel d'annonce pour l'appartement Oasis : vue mer, centre-ville, haut standing"
+      },
+      "title": "Des annonces attractives et captivantes",
+      "text": "L'annonce est la première impression que le futur voyageur aura de votre logement. Nous la rédigeons avec soin : un titre accrocheur, des photos de qualité et une description complète. Votre avis compte : vos suggestions de titre et vos remarques sont les bienvenues.",
+      "items": [
+        "Titre accrocheur",
+        "Photos de qualité",
+        "Description complète"
+      ]
+    },
+    "platforms": {
+      "title": "Nous assurons la visibilité de votre propriété",
+      "text": "Vos annonces sont diffusées sur les principales plateformes de réservation, et sur notre propre site internet.",
+      "logos": [
+        {
+          "src": "logo-airbnb.svg",
+          "alt": "Airbnb"
+        },
+        {
+          "src": "logo-booking.svg",
+          "alt": "Booking.com"
+        },
+        {
+          "src": "logo-vrbo.png",
+          "alt": "Vrbo"
+        },
+        {
+          "src": "logo-expedia.png",
+          "alt": "Expedia"
+        }
+      ]
+    },
+    "channel": {
+      "title": "La synchronisation des calendriers",
+      "text": "Nous utilisons un Channel Manager, un outil qui gère automatiquement vos annonces sur toutes les plateformes en même temps. Disponibilités, tarifs et réservations sont centralisés et synchronisés en temps réel : pas de double réservation, pas d'erreur de calendrier.",
+      "image": {
+        "src": "channel-manager.jpg",
+        "alt": "Capture de notre Channel Manager : les logements gérés et leurs annonces"
+      },
+      "caption": "Notre Channel Manager : tous les logements, leurs annonces et leurs calendriers au même endroit."
+    },
+    "pricing": {
+      "title": "Des revenus optimisés",
+      "paragraphs": [
+        "Grâce à notre connaissance du marché et à des logiciels avancés, le prix de vos nuitées est mis à jour chaque jour. Ces outils tiennent compte des tendances tarifaires de la région, de l'évolution des vols vers Málaga et du remplissage des hôtels voisins. Notre mission : louer votre logement au bon prix, au bon moment, même en période creuse.",
+        "Le prix de chaque nuit est calculé en fonction de :"
+      ],
+      "factors": [
+        {
+          "title": "Taux d'occupation",
+          "text": "Le remplissage de votre calendrier et de la ville"
+        },
+        {
+          "title": "Concurrence",
+          "text": "Les prix des logements comparables autour du vôtre"
+        },
+        {
+          "title": "Saisonnalité",
+          "text": "Hiver doux, printemps, plein été : chaque période a son prix"
+        },
+        {
+          "title": "Événements locaux",
+          "text": "Fêtes, Semana Santa, salons : les pics de demande"
+        }
+      ],
+      "chartTitle": "Un exemple réel : le prix d'une nuit, jour par jour, sur un an",
+      "chartSvg": "<svg viewBox=\"0 0 1000 420\" width=\"100%\" role=\"img\" aria-label=\"Courbe du prix d'une nuit jour par jour, de décembre 2026 à novembre 2027 : environ 100 à 130 € en hiver, 273 € à la Semana Santa, jusqu'à 450 € début août\" style=\"display: block; font-family: 'Open Sans', sans-serif\"><line x1=\"62\" x2=\"980\" y1=\"299.2\" y2=\"299.2\" stroke=\"#E3E7EA\" stroke-width=\"1\"></line><text x=\"52\" y=\"304.2\" text-anchor=\"end\" font-size=\"15\" fill=\"#5C6366\">100 €</text><line x1=\"62\" x2=\"980\" y1=\"230.4\" y2=\"230.4\" stroke=\"#E3E7EA\" stroke-width=\"1\"></line><text x=\"52\" y=\"235.4\" text-anchor=\"end\" font-size=\"15\" fill=\"#5C6366\">200 €</text><line x1=\"62\" x2=\"980\" y1=\"161.6\" y2=\"161.6\" stroke=\"#E3E7EA\" stroke-width=\"1\"></line><text x=\"52\" y=\"166.6\" text-anchor=\"end\" font-size=\"15\" fill=\"#5C6366\">300 €</text><line x1=\"62\" x2=\"980\" y1=\"92.8\" y2=\"92.8\" stroke=\"#E3E7EA\" stroke-width=\"1\"></line><text x=\"52\" y=\"97.8\" text-anchor=\"end\" font-size=\"15\" fill=\"#5C6366\">400 €</text><path d=\"M62.0,295.8 L64.6,295.8 L67.1,308.1 L69.7,307.5 L72.2,306.1 L74.8,306.1 L77.3,306.1 L79.9,306.1 L82.5,310.9 L85.0,311.6 L87.6,311.6 L90.1,311.6 L92.7,306.1 L95.2,306.1 L97.8,306.1 L100.4,283.4 L102.9,277.9 L105.5,263.4 L108.0,254.5 L110.6,245.5 L113.1,249.0 L115.7,246.9 L118.3,245.5 L120.8,234.5 L123.4,230.4 L125.9,224.9 L128.5,224.9 L131.0,231.1 L133.6,255.9 L136.2,282.0 L138.7,290.3 L141.3,286.1 L143.8,286.8 L146.4,301.3 L148.9,297.8 L151.5,295.8 L154.1,301.3 L156.6,303.3 L159.2,306.1 L161.7,301.3 L164.3,297.8 L166.8,295.8 L169.4,299.2 L172.0,301.3 L174.5,301.3 L177.1,301.3 L179.6,295.8 L182.2,294.4 L184.7,290.3 L187.3,295.1 L189.9,295.1 L192.4,297.8 L195.0,293.7 L197.5,291.6 L200.1,286.8 L202.6,286.1 L205.2,291.6 L207.8,293.0 L210.3,292.3 L212.9,290.3 L215.4,288.9 L218.0,275.1 L220.5,277.2 L223.1,278.6 L225.7,280.6 L228.2,293.0 L230.8,290.3 L233.3,288.9 L235.9,282.7 L238.4,286.1 L241.0,294.4 L243.6,298.5 L246.1,294.4 L248.7,293.0 L251.2,288.9 L253.8,282.7 L256.3,279.2 L258.9,290.3 L261.5,293.0 L264.0,293.7 L266.6,290.9 L269.1,288.2 L271.7,275.8 L274.2,274.4 L276.8,289.6 L279.4,294.4 L281.9,290.9 L284.5,290.9 L287.0,287.5 L289.6,278.6 L292.1,276.5 L294.7,275.8 L297.3,290.9 L299.8,289.6 L302.4,290.9 L304.9,286.1 L307.5,278.6 L310.0,280.6 L312.6,286.8 L315.2,291.6 L317.7,290.3 L320.3,290.3 L322.8,287.5 L325.4,278.6 L327.9,213.9 L330.5,217.3 L333.1,219.4 L335.6,218.7 L338.2,207.7 L340.7,207.0 L343.3,202.2 L345.8,180.2 L348.4,206.3 L351.0,286.1 L353.5,288.2 L356.1,286.8 L358.6,284.1 L361.2,279.9 L363.7,274.4 L366.3,278.6 L368.9,285.4 L371.4,280.6 L374.0,276.5 L376.5,267.6 L379.1,257.2 L381.6,260.7 L384.2,273.1 L386.8,274.4 L389.3,278.6 L391.9,272.4 L394.4,262.7 L397.0,251.7 L399.5,258.6 L402.1,270.3 L404.7,278.6 L407.2,275.1 L409.8,270.3 L412.3,255.9 L414.9,244.2 L417.4,246.9 L420.0,266.2 L422.6,278.6 L425.1,275.1 L427.7,273.1 L430.2,264.8 L432.8,247.6 L435.3,246.9 L437.9,264.8 L440.5,268.9 L443.0,266.2 L445.6,264.1 L448.1,256.5 L450.7,246.2 L453.2,246.9 L455.8,261.4 L458.4,268.2 L460.9,267.6 L463.5,262.0 L466.0,256.5 L468.6,228.3 L471.1,229.0 L473.7,244.2 L476.3,260.0 L478.8,261.4 L481.4,266.2 L483.9,255.9 L486.5,248.3 L489.0,239.3 L491.6,260.7 L494.2,263.4 L496.7,268.9 L499.3,257.9 L501.8,240.7 L504.4,241.4 L506.9,229.7 L509.5,246.2 L512.1,244.2 L514.6,246.2 L517.2,163.7 L519.7,155.4 L522.3,136.1 L524.8,105.2 L527.4,124.4 L529.9,153.3 L532.5,209.1 L535.1,217.3 L537.6,214.6 L540.2,198.8 L542.7,198.8 L545.3,224.2 L547.8,229.0 L550.4,239.3 L553.0,242.8 L555.5,233.2 L558.1,211.8 L560.6,213.9 L563.2,226.3 L565.7,224.9 L568.3,227.0 L570.9,185.0 L573.4,173.3 L576.0,156.8 L578.5,157.5 L581.1,182.9 L583.6,194.6 L586.2,207.0 L588.8,207.0 L591.3,186.4 L593.9,168.5 L596.4,165.7 L599.0,197.4 L601.5,189.8 L604.1,194.6 L606.7,191.2 L609.2,174.0 L611.8,152.0 L614.3,153.3 L616.9,187.1 L619.4,188.4 L622.0,185.7 L624.6,186.4 L627.1,166.4 L629.7,149.9 L632.2,149.9 L634.8,180.2 L637.3,182.2 L639.9,187.1 L642.5,182.9 L645.0,162.3 L647.6,142.3 L650.1,135.5 L652.7,166.4 L655.2,168.5 L657.8,154.7 L660.4,150.6 L662.9,58.4 L665.5,58.4 L668.0,58.4 L670.6,58.4 L673.1,58.4 L675.7,58.4 L678.3,58.4 L680.8,58.4 L683.4,58.4 L685.9,121.7 L688.5,79.0 L691.0,79.0 L693.6,79.0 L696.2,79.0 L698.7,79.0 L701.3,79.0 L703.8,120.3 L706.4,123.8 L708.9,136.1 L711.5,138.2 L714.1,124.4 L716.6,132.0 L719.2,132.0 L721.7,126.5 L724.3,200.8 L726.8,200.1 L729.4,196.7 L732.0,182.9 L734.5,146.5 L737.1,141.6 L739.6,155.4 L742.2,189.1 L744.7,207.0 L747.3,210.4 L749.9,194.6 L752.4,179.5 L755.0,170.5 L757.5,171.9 L760.1,195.3 L762.6,208.4 L765.2,203.6 L767.8,202.9 L770.3,197.4 L772.9,191.2 L775.4,190.5 L778.0,204.9 L780.5,211.8 L783.1,211.8 L785.7,211.8 L788.2,207.7 L790.8,181.6 L793.3,180.9 L795.9,210.4 L798.4,198.1 L801.0,198.1 L803.6,198.1 L806.1,198.1 L808.7,196.0 L811.2,201.5 L813.8,220.1 L816.3,205.6 L818.9,220.1 L821.5,220.1 L824.0,220.1 L826.6,216.0 L829.1,213.2 L831.7,238.0 L834.2,238.0 L836.8,241.4 L839.4,250.4 L841.9,250.4 L844.5,214.6 L847.0,219.4 L849.6,219.4 L852.1,219.4 L854.7,255.9 L857.3,257.9 L859.8,251.7 L862.4,249.0 L864.9,253.8 L867.5,255.2 L870.0,255.2 L872.6,267.6 L875.2,266.2 L877.7,266.2 L880.3,259.3 L882.8,262.7 L885.4,266.2 L887.9,266.2 L890.5,282.0 L893.1,288.2 L895.6,266.2 L898.2,266.9 L900.7,265.5 L903.3,264.1 L905.8,271.7 L908.4,282.0 L911.0,287.5 L913.5,286.8 L916.1,284.8 L918.6,282.0 L921.2,282.0 L923.7,282.0 L926.3,282.0 L928.9,295.1 L931.4,290.3 L934.0,284.8 L936.5,281.3 L939.1,290.9 L941.6,290.3 L944.2,293.0 L946.8,292.3 L949.3,290.3 L951.9,284.1 L954.4,277.2 L957.0,287.5 L959.5,288.9 L962.1,289.6 L964.7,288.9 L967.2,287.5 L969.8,280.6 L972.3,273.1 L974.9,285.4 L977.4,293.7 L980.0,299.2 L980.0,368.0 L62.0,368.0 Z\" fill=\"#F7B438\" fill-opacity=\"0.22\"></path><path d=\"M62.0,295.8 L64.6,295.8 L67.1,308.1 L69.7,307.5 L72.2,306.1 L74.8,306.1 L77.3,306.1 L79.9,306.1 L82.5,310.9 L85.0,311.6 L87.6,311.6 L90.1,311.6 L92.7,306.1 L95.2,306.1 L97.8,306.1 L100.4,283.4 L102.9,277.9 L105.5,263.4 L108.0,254.5 L110.6,245.5 L113.1,249.0 L115.7,246.9 L118.3,245.5 L120.8,234.5 L123.4,230.4 L125.9,224.9 L128.5,224.9 L131.0,231.1 L133.6,255.9 L136.2,282.0 L138.7,290.3 L141.3,286.1 L143.8,286.8 L146.4,301.3 L148.9,297.8 L151.5,295.8 L154.1,301.3 L156.6,303.3 L159.2,306.1 L161.7,301.3 L164.3,297.8 L166.8,295.8 L169.4,299.2 L172.0,301.3 L174.5,301.3 L177.1,301.3 L179.6,295.8 L182.2,294.4 L184.7,290.3 L187.3,295.1 L189.9,295.1 L192.4,297.8 L195.0,293.7 L197.5,291.6 L200.1,286.8 L202.6,286.1 L205.2,291.6 L207.8,293.0 L210.3,292.3 L212.9,290.3 L215.4,288.9 L218.0,275.1 L220.5,277.2 L223.1,278.6 L225.7,280.6 L228.2,293.0 L230.8,290.3 L233.3,288.9 L235.9,282.7 L238.4,286.1 L241.0,294.4 L243.6,298.5 L246.1,294.4 L248.7,293.0 L251.2,288.9 L253.8,282.7 L256.3,279.2 L258.9,290.3 L261.5,293.0 L264.0,293.7 L266.6,290.9 L269.1,288.2 L271.7,275.8 L274.2,274.4 L276.8,289.6 L279.4,294.4 L281.9,290.9 L284.5,290.9 L287.0,287.5 L289.6,278.6 L292.1,276.5 L294.7,275.8 L297.3,290.9 L299.8,289.6 L302.4,290.9 L304.9,286.1 L307.5,278.6 L310.0,280.6 L312.6,286.8 L315.2,291.6 L317.7,290.3 L320.3,290.3 L322.8,287.5 L325.4,278.6 L327.9,213.9 L330.5,217.3 L333.1,219.4 L335.6,218.7 L338.2,207.7 L340.7,207.0 L343.3,202.2 L345.8,180.2 L348.4,206.3 L351.0,286.1 L353.5,288.2 L356.1,286.8 L358.6,284.1 L361.2,279.9 L363.7,274.4 L366.3,278.6 L368.9,285.4 L371.4,280.6 L374.0,276.5 L376.5,267.6 L379.1,257.2 L381.6,260.7 L384.2,273.1 L386.8,274.4 L389.3,278.6 L391.9,272.4 L394.4,262.7 L397.0,251.7 L399.5,258.6 L402.1,270.3 L404.7,278.6 L407.2,275.1 L409.8,270.3 L412.3,255.9 L414.9,244.2 L417.4,246.9 L420.0,266.2 L422.6,278.6 L425.1,275.1 L427.7,273.1 L430.2,264.8 L432.8,247.6 L435.3,246.9 L437.9,264.8 L440.5,268.9 L443.0,266.2 L445.6,264.1 L448.1,256.5 L450.7,246.2 L453.2,246.9 L455.8,261.4 L458.4,268.2 L460.9,267.6 L463.5,262.0 L466.0,256.5 L468.6,228.3 L471.1,229.0 L473.7,244.2 L476.3,260.0 L478.8,261.4 L481.4,266.2 L483.9,255.9 L486.5,248.3 L489.0,239.3 L491.6,260.7 L494.2,263.4 L496.7,268.9 L499.3,257.9 L501.8,240.7 L504.4,241.4 L506.9,229.7 L509.5,246.2 L512.1,244.2 L514.6,246.2 L517.2,163.7 L519.7,155.4 L522.3,136.1 L524.8,105.2 L527.4,124.4 L529.9,153.3 L532.5,209.1 L535.1,217.3 L537.6,214.6 L540.2,198.8 L542.7,198.8 L545.3,224.2 L547.8,229.0 L550.4,239.3 L553.0,242.8 L555.5,233.2 L558.1,211.8 L560.6,213.9 L563.2,226.3 L565.7,224.9 L568.3,227.0 L570.9,185.0 L573.4,173.3 L576.0,156.8 L578.5,157.5 L581.1,182.9 L583.6,194.6 L586.2,207.0 L588.8,207.0 L591.3,186.4 L593.9,168.5 L596.4,165.7 L599.0,197.4 L601.5,189.8 L604.1,194.6 L606.7,191.2 L609.2,174.0 L611.8,152.0 L614.3,153.3 L616.9,187.1 L619.4,188.4 L622.0,185.7 L624.6,186.4 L627.1,166.4 L629.7,149.9 L632.2,149.9 L634.8,180.2 L637.3,182.2 L639.9,187.1 L642.5,182.9 L645.0,162.3 L647.6,142.3 L650.1,135.5 L652.7,166.4 L655.2,168.5 L657.8,154.7 L660.4,150.6 L662.9,58.4 L665.5,58.4 L668.0,58.4 L670.6,58.4 L673.1,58.4 L675.7,58.4 L678.3,58.4 L680.8,58.4 L683.4,58.4 L685.9,121.7 L688.5,79.0 L691.0,79.0 L693.6,79.0 L696.2,79.0 L698.7,79.0 L701.3,79.0 L703.8,120.3 L706.4,123.8 L708.9,136.1 L711.5,138.2 L714.1,124.4 L716.6,132.0 L719.2,132.0 L721.7,126.5 L724.3,200.8 L726.8,200.1 L729.4,196.7 L732.0,182.9 L734.5,146.5 L737.1,141.6 L739.6,155.4 L742.2,189.1 L744.7,207.0 L747.3,210.4 L749.9,194.6 L752.4,179.5 L755.0,170.5 L757.5,171.9 L760.1,195.3 L762.6,208.4 L765.2,203.6 L767.8,202.9 L770.3,197.4 L772.9,191.2 L775.4,190.5 L778.0,204.9 L780.5,211.8 L783.1,211.8 L785.7,211.8 L788.2,207.7 L790.8,181.6 L793.3,180.9 L795.9,210.4 L798.4,198.1 L801.0,198.1 L803.6,198.1 L806.1,198.1 L808.7,196.0 L811.2,201.5 L813.8,220.1 L816.3,205.6 L818.9,220.1 L821.5,220.1 L824.0,220.1 L826.6,216.0 L829.1,213.2 L831.7,238.0 L834.2,238.0 L836.8,241.4 L839.4,250.4 L841.9,250.4 L844.5,214.6 L847.0,219.4 L849.6,219.4 L852.1,219.4 L854.7,255.9 L857.3,257.9 L859.8,251.7 L862.4,249.0 L864.9,253.8 L867.5,255.2 L870.0,255.2 L872.6,267.6 L875.2,266.2 L877.7,266.2 L880.3,259.3 L882.8,262.7 L885.4,266.2 L887.9,266.2 L890.5,282.0 L893.1,288.2 L895.6,266.2 L898.2,266.9 L900.7,265.5 L903.3,264.1 L905.8,271.7 L908.4,282.0 L911.0,287.5 L913.5,286.8 L916.1,284.8 L918.6,282.0 L921.2,282.0 L923.7,282.0 L926.3,282.0 L928.9,295.1 L931.4,290.3 L934.0,284.8 L936.5,281.3 L939.1,290.9 L941.6,290.3 L944.2,293.0 L946.8,292.3 L949.3,290.3 L951.9,284.1 L954.4,277.2 L957.0,287.5 L959.5,288.9 L962.1,289.6 L964.7,288.9 L967.2,287.5 L969.8,280.6 L972.3,273.1 L974.9,285.4 L977.4,293.7 L980.0,299.2\" fill=\"none\" stroke=\"#C78A12\" stroke-width=\"2\" stroke-linejoin=\"round\"></path><line x1=\"62\" x2=\"980\" y1=\"368.0\" y2=\"368.0\" stroke=\"#9AA3A8\" stroke-width=\"1\"></line><text x=\"85.0\" y=\"394\" text-anchor=\"middle\" font-size=\"15\" fill=\"#5C6366\">déc.</text><text x=\"164.3\" y=\"394\" text-anchor=\"middle\" font-size=\"15\" fill=\"#5C6366\">janv.</text><text x=\"243.6\" y=\"394\" text-anchor=\"middle\" font-size=\"15\" fill=\"#5C6366\">févr.</text><text x=\"315.2\" y=\"394\" text-anchor=\"middle\" font-size=\"15\" fill=\"#5C6366\">mars</text><text x=\"394.4\" y=\"394\" text-anchor=\"middle\" font-size=\"15\" fill=\"#5C6366\">avr.</text><text x=\"471.1\" y=\"394\" text-anchor=\"middle\" font-size=\"15\" fill=\"#5C6366\">mai</text><text x=\"550.4\" y=\"394\" text-anchor=\"middle\" font-size=\"15\" fill=\"#5C6366\">juin</text><text x=\"627.1\" y=\"394\" text-anchor=\"middle\" font-size=\"15\" fill=\"#5C6366\">juil.</text><text x=\"706.4\" y=\"394\" text-anchor=\"middle\" font-size=\"15\" fill=\"#5C6366\">août</text><text x=\"785.7\" y=\"394\" text-anchor=\"middle\" font-size=\"15\" fill=\"#5C6366\">sept.</text><text x=\"862.4\" y=\"394\" text-anchor=\"middle\" font-size=\"15\" fill=\"#5C6366\">oct.</text><text x=\"941.6\" y=\"394\" text-anchor=\"middle\" font-size=\"15\" fill=\"#5C6366\">nov.</text><circle cx=\"125.9\" cy=\"224.9\" r=\"5\" fill=\"#414548\" stroke=\"#ffffff\" stroke-width=\"2\"></circle><text x=\"125.9\" y=\"208.9\" text-anchor=\"start\" font-size=\"15\" font-weight=\"700\" fill=\"#1D2226\">Fêtes de fin d'année · 208 €</text><circle cx=\"345.8\" cy=\"180.2\" r=\"5\" fill=\"#414548\" stroke=\"#ffffff\" stroke-width=\"2\"></circle><text x=\"345.8\" y=\"164.2\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#1D2226\">Semana Santa · 273 €</text><circle cx=\"670.6\" cy=\"58.4\" r=\"5\" fill=\"#414548\" stroke=\"#ffffff\" stroke-width=\"2\"></circle><text x=\"660.6\" y=\"62.4\" text-anchor=\"end\" font-size=\"15\" font-weight=\"700\" fill=\"#1D2226\">Plein été · 450 €</text><circle cx=\"928.9\" cy=\"295.1\" r=\"5\" fill=\"#414548\" stroke=\"#ffffff\" stroke-width=\"2\"></circle><text x=\"918.9\" y=\"279.1\" text-anchor=\"end\" font-size=\"15\" font-weight=\"700\" fill=\"#1D2226\">Basse saison · 106 €</text><circle cx=\"524.8\" cy=\"105.2\" r=\"5\" fill=\"#414548\" stroke=\"#ffffff\" stroke-width=\"2\"></circle><text x=\"514.8\" y=\"93.2\" text-anchor=\"end\" font-size=\"15\" font-weight=\"700\" fill=\"#1D2226\">Pic de demande · 382 €</text></svg>",
+      "chartCaption": "Prix fixés par notre outil de tarification pour Brisa (2 chambres, mini-piscine, terrasse vue mer), de décembre 2026 à novembre 2027. Relevé du 5 décembre 2026 : ces prix continuent d'évoluer avec la demande."
+    }
+  },
+  "voyageurs": {
+    "title": "02 · Les Voyageurs",
+    "intro": "Notre présence pour un séjour en toute sérénité, dès le premier contact.",
+    "image": {
+      "src": "guests-arriving.jpg",
+      "alt": "Voyageurs arrivant avec leurs valises"
+    },
+    "steps": [
+      {
+        "label": "01 · PRISE DE CONTACT",
+        "title": "Une équipe polyglotte",
+        "text": "Avant l'arrivée, chaque voyageur reçoit un message personnalisé : détails de la réservation, adresse exacte, transports et accès au logement. Nous communiquons autant que possible dans sa langue : français, anglais, espagnol ou autre."
+      },
+      {
+        "label": "02 · COMMUNICATION",
+        "title": "Résolution des problèmes",
+        "text": "Nous restons disponibles pour répondre à toutes les questions, et nous assurons que chaque voyageur se sente prêt et à l'aise, « chez lui, chez vous »."
+      },
+      {
+        "label": "03 · URGENCES",
+        "title": "Des imprévus qui ne gâchent pas le séjour",
+        "text": "Problème technique, question sur un équipement, demande particulière : nous intervenons rapidement. Nous recommandons aussi activités et restaurants de la région."
+      },
+      {
+        "label": "04 · ASSISTANCE",
+        "title": "Disponibles 24 h/24, 7 j/7",
+        "text": "Parce que les imprévus n'ont pas d'horaire, notre équipe assiste vos voyageurs de jour comme de nuit, pour un séjour sans tracas."
+      }
+    ],
+    "sensor": {
+      "image": {
+        "src": "minut-noise-sensor.jpg",
+        "alt": "Capteur de bruit Minut installé dans les logements"
+      },
+      "label": "NOUVEAUX LOGEMENTS · INCLUS DANS LA COMMISSION",
+      "title": "Le respect de vos voisins",
+      "text": "Pour chaque nouveau logement confié, nous installons un capteur de bruit Minut, inclus dans notre commission. Il mesure uniquement le niveau sonore, en décibels : aucune conversation n'est enregistrée. Si le bruit dépasse le seuil fixé, en particulier la nuit, nous sommes alertés et nous contactons aussitôt les voyageurs. Moins de plaintes de voisins, et votre logement protégé des fêtes."
+    }
+  },
+  "estimateBand": {
+    "ariaLabel": "Estimation gratuite",
+    "title": "Combien pourrait vous rapporter votre appartement ?",
+    "text": "Recevez une estimation gratuite et sans engagement de vos revenus locatifs.",
+    "cta": "Demander une estimation gratuite de vos revenus"
+  },
+  "checkin": {
+    "title": "03 · Les Check-in",
+    "intro": "Un accueil personnalisé, simple, et dans le respect des normes légales.",
+    "online": {
+      "title": "Online check-in",
+      "text": "La loi organique 4/2015 du 30 mars impose de collecter les informations des voyageurs. Avant l'arrivée, nous envoyons un lien sécurisé : les voyageurs transmettent leurs documents en quelques minutes, sans perdre de temps à l'arrivée. Besoin d'aide pour obtenir votre numéro SES Hospedajes ? Nous vous accompagnons.",
+      "steps": [
+        {
+          "title": "1 · La Conciergerie Del Sol",
+          "text": "envoie aux voyageurs un lien sécurisé."
+        },
+        {
+          "title": "2 · Le voyageur",
+          "text": "scanne son document d'identité."
+        },
+        {
+          "title": "3 · Les autorités",
+          "text": "reçoivent les informations directement."
+        }
+      ]
+    },
+    "inPerson": {
+      "image": {
+        "src": "key-handover.jpg",
+        "alt": "Remise des clés à un voyageur"
+      },
+      "title": "Check-in en personne",
+      "text": "Notre équipe rencontre chaque voyageur pour lui souhaiter la bienvenue, répondre à ses questions et faire le tour du logement, pour qu'il se sente immédiatement chez lui.",
+      "items": [
+        "Une rencontre humaine et chaleureuse",
+        "Visite du logement, pièce par pièce",
+        "Accès à la résidence",
+        "Présentation des équipements",
+        "Recommandations : activités, restaurants",
+        "Remise des clés : portes, portails, piscine"
+      ],
+      "quote": "« Philip était très sympathique, professionnel et accueillant. Il a été réactif et arrangeant à nos demandes. De petites attentions ont démontré une réelle préoccupation et attention pour les clients. »",
+      "quoteAuthor": "Jerry, voyageur, avis laissé sur Airbnb"
+    },
+    "extras": [
+      {
+        "image": {
+          "src": "welcome-guide-cover.jpg",
+          "alt": "Couverture du guide de bienvenue remis aux voyageurs"
+        },
+        "title": "Un guide complet",
+        "text": "Code wifi, contacts utiles et numéros d'urgence, mode d'emploi des appareils, règles à respecter, activités culturelles et de loisirs, restaurants recommandés, horaires de transport."
+      },
+      {
+        "image": {
+          "src": "welcome-gift.jpg",
+          "alt": "Panier de bienvenue"
+        },
+        "title": "Un cadeau de bienvenue",
+        "text": "Une bouteille de vin (rouge ou blanc selon la saison), des chaussons confortables, des produits d'hygiène de qualité et un snack : une première impression mémorable dès l'arrivée."
+      }
+    ]
+  },
+  "entretien": {
+    "title": "04 · L'Entretien",
+    "intro": "Une équipe professionnelle et méticuleuse, avant l'arrivée comme après le départ.",
+    "cards": [
+      {
+        "image": {
+          "src": "cleaning-apartment.jpg",
+          "alt": "Appartement propre et rangé"
+        },
+        "title": "Le ménage",
+        "text": "Effectué le jour même du départ des voyageurs, par notre équipe dédiée et une société de nettoyage professionnelle spécialisée en location saisonnière."
+      },
+      {
+        "image": {
+          "src": "cleaning-procedures.jpg",
+          "alt": "Nettoyage d'une surface"
+        },
+        "title": "Des procédures strictes",
+        "text": "Dépoussiérage complet, aspirateur, ampoules et piles des télécommandes vérifiées, empreintes effacées, plantes arrosées, bandeau « désinfecté » sur les toilettes."
+      },
+      {
+        "image": {
+          "src": "laundry-towels.jpg",
+          "alt": "Pile de serviettes propres"
+        },
+        "title": "Notre laverie, notre plus bel atout",
+        "text": "Une laverie entièrement internalisée dans nos locaux : draps et serviettes lavés selon des standards stricts, avec des produits professionnels, et toujours disponibles."
+      },
+      {
+        "image": {
+          "src": "restocking.jpg",
+          "alt": "Bouteille d'huile d'olive"
+        },
+        "title": "Le réassort",
+        "text": "Éponges, sacs poubelle, café, sucre, huile : les essentiels sont toujours là, pour que vos voyageurs profitent de leurs vacances sans courses à faire."
+      }
+    ]
+  },
+  "digital": {
+    "title": "Le Digital : votre bien en ligne, et entre vos mains",
+    "website": {
+      "image": {
+        "src": "website-home.jpg",
+        "alt": "Page d'accueil du site lcdsol.com : réservez vos vacances sous le soleil andalou"
+      },
+      "title": "Votre appartement sur notre site",
+      "text": "Chaque bien que nous gérons est publié sur notre site internet, avec une description détaillée et des photos de qualité : une visibilité supplémentaire pour augmenter vos réservations."
+    },
+    "app": {
+      "image": {
+        "src": "owner-app-calendar.png",
+        "alt": "Calendrier de l'application mobile réservée aux propriétaires, avec les réservations Airbnb et Booking.com"
+      },
+      "title": "Une application mobile dédiée",
+      "text": "Suivez en temps réel le calendrier de votre appartement, consultez les réservations et gérez vos disponibilités depuis votre téléphone.",
+      "items": [
+        "**Disponibilité :** le calendrier en un coup d'œil",
+        "**Prix :** les tarifs appliqués à chaque nuit"
+      ]
+    }
+  },
+  "galerie": {
+    "title": "Quelques-uns des appartements que nous gérons",
+    "intro": "Des logements soignés, mis en valeur et entretenus par notre équipe.",
+    "photos": [
+      {
+        "src": "gallery-brisa.jpg",
+        "alt": "Brisa · terrasse vue mer",
+        "caption": "Brisa · terrasse vue mer"
+      },
+      {
+        "src": "gallery-rooftop.jpg",
+        "alt": "Rooftop avec salon extérieur",
+        "caption": "Rooftop avec salon extérieur"
+      },
+      {
+        "src": "gallery-consuelo.jpg",
+        "alt": "Consuelo · jacuzzi privé",
+        "caption": "Consuelo · jacuzzi privé"
+      },
+      {
+        "src": "gallery-malaga-bay.jpg",
+        "alt": "Salon face à la baie de Málaga",
+        "caption": "Salon face à la baie de Málaga"
+      },
+      {
+        "src": "gallery-terrazas.jpg",
+        "alt": "Terrazas · jacuzzi privé en terrasse",
+        "caption": "Terrazas · jacuzzi privé en terrasse"
+      },
+      {
+        "src": "gallery-horizon.jpg",
+        "alt": "Horizon · plunge pool vue mer",
+        "caption": "Horizon · plunge pool vue mer"
+      },
+      {
+        "src": "gallery-atlantis.jpg",
+        "alt": "Atlantis · salon lumineux",
+        "caption": "Atlantis · salon lumineux"
+      },
+      {
+        "src": "gallery-oasis.jpg",
+        "alt": "Oasis · balcon vue mer",
+        "caption": "Oasis · balcon vue mer"
+      }
+    ]
+  },
+  "faq": {
+    "title": "Questions fréquemment posées",
+    "pricing": {
+      "question": "Combien coûtent vos services ?",
+      "title": "Gestion intégrale",
+      "subtitle": "Une formule tout compris",
+      "included": [
+        "Photos professionnelles et annonces optimisées",
+        "Diffusion sur Airbnb, Booking.com, Vrbo, Expedia et notre site",
+        "Calendriers synchronisés (Channel Manager)",
+        "Prix ajustés chaque jour",
+        "Communication avec les voyageurs en français, espagnol et anglais",
+        "Assistance aux voyageurs 24 h/24, 7 j/7",
+        "Check-in en ligne et enregistrement SES Hospedajes",
+        "Accueil en personne et remise des clés",
+        "Guide et cadeau de bienvenue",
+        "Ménage le jour du départ et linge de notre propre laverie",
+        "Réassort des consommables",
+        "Application propriétaire",
+        "Accompagnement pour la licence touristique (VFT)",
+        "Capteur de bruit Minut (nouveaux logements)"
+      ],
+      "price": "20 %",
+      "priceSuffix": "+ IVA",
+      "priceLabel": "de commission sur vos revenus nets",
+      "priceNote": "calculée après déduction de la commission d'Airbnb, de Booking.com ou de la plateforme concernée",
+      "noSetupFee": "Sans frais d'entrée",
+      "cleaningTitle": "Et le ménage ?",
+      "cleaningText": "Il est payé par les voyageurs au moment de la réservation, avec les frais de ménage de l'annonce. La plateforme vous verse ces frais avec le prix du séjour, et nous vous les refacturons ensuite : le ménage ne vous coûte rien.",
+      "cta": "Demander une estimation gratuite de vos revenus"
+    },
+    "items": [
+      {
+        "question": "Comment évitez-vous les fêtes et les nuisances ?",
+        "answer": "Chaque nouveau logement est équipé d'un capteur de bruit Minut, inclus dans notre commission. Il mesure uniquement le niveau sonore, sans enregistrer les conversations. En cas de dépassement du seuil, nous sommes alertés et contactons aussitôt les voyageurs."
+      },
+      {
+        "question": "Puis-je bloquer des dates pour profiter de mon logement ?",
+        "answer": "Bien sûr. Votre logement reste le vôtre : vous pouvez y venir quand vous le souhaitez, dans la limite des disponibilités. Nous vous conseillons simplement d'éviter les périodes de forte demande afin de préserver au mieux votre rentabilité."
+      },
+      {
+        "question": "Que se passe-t-il en cas de dégâts après une réservation ?",
+        "answer": "En tant qu'hôte, nous contactons la plateforme par laquelle le logement a été loué et engageons pour vous les démarches auprès des assurances."
+      },
+      {
+        "question": "Quand et comment suis-je payé ?",
+        "answer": "Vos coordonnées bancaires sont enregistrées directement sur les plateformes : c'est elles qui vous paient. Nous vous envoyons ensuite la facture de notre commission, calculée sur les sommes que vous avez reçues."
+      },
+      {
+        "question": "Les voyageurs peuvent-ils venir avec leurs animaux ?",
+        "answer": "La décision vous appartient. Nous vous recommandons de ne pas accepter les chiens de plus de 10 kilos ; nous avons constaté qu'accepter les animaux peut entraîner davantage de réservations."
+      },
+      {
+        "question": "Quelle est la durée du contrat ?",
+        "answer": "Un mois, renouvelable."
+      },
+      {
+        "question": "Comment mettre fin au contrat ?",
+        "answer": "Par simple lettre recommandée avec accusé de réception. La fin du contrat prend effet 30 jours après sa réception."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contactez-nous pour discuter de vos besoins",
+    "text": "Vous avez des questions, ou vous êtes prêt à nous confier la gestion de votre bien ? Notre équipe se fera un plaisir de vous répondre et de vous accompagner. Ensemble, faisons de chaque séjour un moment inoubliable.",
+    "addressLabel": "Adresse :",
+    "address": "Av. Isabel Manoja, Edificio San Enrique, 6 · 29620 Torremolinos",
+    "emailLabel": "E-mail :",
+    "email": "contact@lcdsol.com",
+    "phoneLabel": "Téléphone :",
+    "phones": [
+      {
+        "tel": "+34695044128",
+        "number": "+34 695 044 128",
+        "language": "(français)"
+      },
+      {
+        "tel": "+34659431087",
+        "number": "+34 659 431 087",
+        "language": "(español)"
+      },
+      {
+        "tel": "+34744649533",
+        "number": "+34 744 649 533",
+        "language": "(English)"
+      }
+    ],
+    "callCta": "Appelez-nous",
+    "callTel": "+34659431087",
+    "emailCta": "Écrivez-nous",
+    "image": {
+      "src": "agency-front.jpg",
+      "alt": "Façade de l'agence La Conciergerie Del Sol, avenue Isabel Manoja à Torremolinos"
+    }
+  },
+  "form": {
+    "heading": "Recevez votre estimation gratuite",
+    "subheading": "Sans engagement. Réponse dans la journée, en semaine.",
+    "labels": {
+      "nom": "Nom et prénom *",
+      "telephone": "Téléphone / WhatsApp *",
+      "email": "E-mail *",
+      "ville": "Ville du bien *",
+      "type": "Type de bien *",
+      "licence": "Licence touristique (VFT)",
+      "langue": "Langue de contact",
+      "message": "Votre message"
+    },
+    "choose": "Choisir…",
+    "options": {
+      "ville": [
+        {
+          "value": "Torremolinos",
+          "label": "Torremolinos"
+        },
+        {
+          "value": "Benalmádena",
+          "label": "Benalmádena"
+        },
+        {
+          "value": "Fuengirola",
+          "label": "Fuengirola"
+        },
+        {
+          "value": "Málaga",
+          "label": "Málaga"
+        },
+        {
+          "value": "Autre",
+          "label": "Autre"
+        }
+      ],
+      "type": [
+        {
+          "value": "Studio",
+          "label": "Studio"
+        },
+        {
+          "value": "1 chambre",
+          "label": "1 chambre"
+        },
+        {
+          "value": "2 chambres",
+          "label": "2 chambres"
+        },
+        {
+          "value": "3 chambres ou plus",
+          "label": "3 chambres ou plus"
+        },
+        {
+          "value": "Villa",
+          "label": "Villa"
+        }
+      ],
+      "licence": [
+        {
+          "value": "Oui",
+          "label": "Oui"
+        },
+        {
+          "value": "Non",
+          "label": "Non"
+        },
+        {
+          "value": "En cours",
+          "label": "En cours"
+        }
+      ],
+      "langue": [
+        {
+          "value": "Français",
+          "label": "Français"
+        },
+        {
+          "value": "Español",
+          "label": "Español"
+        },
+        {
+          "value": "English",
+          "label": "English"
+        }
+      ]
+    },
+    "messagePlaceholder": "Adresse, équipements, disponibilités…",
+    "consent": "J'accepte que La Conciergerie Del Sol utilise ces informations pour me recontacter au sujet de ma demande.",
+    "privacyLink": "Politique de confidentialité",
+    "submit": "Recevoir mon estimation gratuite",
+    "requiredNote": "* Champs obligatoires"
+  },
+  "footer": {
+    "copyright": "La Conciergerie Del Sol by La Conciergerie Del Mar · Tous droits réservés à La Conciergerie Del Mar S.L.",
+    "links": [
+      "Mentions légales",
+      "Politique de confidentialité",
+      "Cookies"
+    ]
+  }
+}

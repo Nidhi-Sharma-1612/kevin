@@ -27,23 +27,23 @@ const FIELDS = [
 
 type FieldName = (typeof FIELDS)[number]["name"];
 
-// Visitor confirmation, in the language of the page they used. Generic
-// wording until the client supplies their own.
+// Visitor confirmation, in the language of the page they used. The reply
+// time matches the promise on the owner pages ("same day, on weekdays").
 const CONFIRMATION: Record<Lang, { subject: string; body: (name: string) => string }> = {
   fr: {
     subject: "Votre demande d'estimation – La Conciergerie Del Sol",
     body: (name) =>
-      `Bonjour ${name},\n\nMerci pour votre demande d'estimation de revenus. Nous l'avons bien reçue et nous vous contacterons très prochainement.\n\nÀ bientôt,\nLa Conciergerie Del Sol\n${LEADS_EMAIL} · +34 695 044 128`,
+      `Bonjour ${name},\n\nMerci pour votre demande d'estimation de revenus. Nous l'avons bien reçue et nous vous répondons dans la journée, en semaine.\n\nÀ bientôt,\nLa Conciergerie Del Sol\n${LEADS_EMAIL} · +34 695 044 128`,
   },
   es: {
     subject: "Su solicitud de estimación – La Conciergerie Del Sol",
     body: (name) =>
-      `Hola ${name}:\n\nGracias por su solicitud de estimación de ingresos. La hemos recibido y nos pondremos en contacto con usted muy pronto.\n\nUn saludo,\nLa Conciergerie Del Sol\n${LEADS_EMAIL} · +34 659 431 087`,
+      `Hola ${name}:\n\nGracias por su solicitud de estimación de ingresos. La hemos recibido y le responderemos en el día, entre semana.\n\nUn saludo,\nLa Conciergerie Del Sol\n${LEADS_EMAIL} · +34 659 431 087`,
   },
   en: {
     subject: "Your estimate request – La Conciergerie Del Sol",
     body: (name) =>
-      `Hello ${name},\n\nThank you for your income estimate request. We've received it and will be in touch shortly.\n\nBest regards,\nLa Conciergerie Del Sol\n${LEADS_EMAIL} · +34 744 649 533`,
+      `Hello ${name},\n\nThank you for your income estimate request. We've received it and will reply the same day, on weekdays.\n\nBest regards,\nLa Conciergerie Del Sol\n${LEADS_EMAIL} · +34 744 649 533`,
   },
 };
 

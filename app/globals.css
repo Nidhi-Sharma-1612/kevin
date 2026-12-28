@@ -48,6 +48,29 @@
   --font-display: var(--font-fraunces);
   --font-sans: var(--font-inter);
 
+  /* Owner landing pages only — the client's own design spec (Dec 2026).
+     Font variables are set on those pages' wrapper (components/owner). */
+  --font-owner-heading: var(--font-montserrat), sans-serif;
+  --font-owner-body: var(--font-open-sans), system-ui, sans-serif;
+  --color-owner-yellow: #f7b438;
+  --color-owner-gold: #c78a12;
+  --color-owner-gold-dark: #8a5a00;
+  --color-owner-sky: #75cdf3;
+  --color-owner-sky-tint: #e8f6fd;
+  --color-owner-grey: #414548;
+  --color-owner-ink: #1d2226;
+  --color-owner-text: #2e3236;
+  --color-owner-muted: #5c6366;
+  --color-owner-muted-dark: #3e4a4e;
+  --color-owner-cream: #fdf0d5;
+  --color-owner-light: #f4f6f7;
+  --color-owner-light-alt: #f5f7f8;
+  --color-owner-border: #dde1e4;
+  --color-owner-border-light: #e3e7ea;
+  --color-owner-input: #c9cfd3;
+  --color-owner-mist: #e4e8ea;
+  --color-owner-mist-dark: #d9dee1;
+
   --shadow-soft: 0 2px 8px 0 rgb(35 39 42 / 0.06), 0 12px 32px -8px rgb(35 39 42 / 0.12);
   --shadow-card: 0 1px 2px 0 rgb(35 39 42 / 0.06), 0 8px 24px -6px rgb(35 39 42 / 0.10);
 

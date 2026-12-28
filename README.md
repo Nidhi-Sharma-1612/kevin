@@ -101,6 +101,19 @@ lib/
   Translate leaves them alone; the language switcher sends visitors to the
   matching page instead. The contact form submits nothing — it opens
   WhatsApp with a drafted message, on a different number per language.
+- **Owner landing pages** — `/fr/gestion-locative-torremolinos`,
+  `/es/gestion-alquiler-vacacional-torremolinos` and
+  `/en/holiday-rental-management-torremolinos`, rebuilt from the client's
+  handoff pack in their own design (Montserrat / Open Sans, `owner-*`
+  colours in `globals.css`). Copy is in `lib/owner-content/*.json`,
+  extracted from the client's HTML so bold text and image descriptions
+  match; texts we wrote (meta descriptions, form messages) are in
+  `lib/owner-content.ts`. Images and the hero videos are in
+  `public/owners/`. The estimate form posts to `/api/owner-estimate`.
+  **Not launched yet:** `OWNER_PAGES_LIVE` in `lib/owner-pages.ts` keeps the
+  pages out of search engines, the sitemap and the footer until the legal
+  texts are final; set the legal page URLs in `OWNER_LEGAL_URLS` and flip
+  the flag to launch.
 - **Video tours** — YouTube links per apartment live on the admin panel's
   `video-tours` page (one row per apartment, keyed by Lodgify id;
   `lib/video-tours.ts`). An apartment with a link gets a "Watch video tour"

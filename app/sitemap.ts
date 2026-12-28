@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { getAllProperties } from "@/lib/properties";
+import { OWNER_PAGES_LIVE, OWNER_PATHS } from "@/lib/owner-pages";
 import { PARTNER_PATHS } from "@/lib/partner-pages";
 import { absoluteUrl } from "@/lib/site-url";
 
@@ -24,6 +25,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     es: absoluteUrl(PARTNER_PATHS.es),
     en: absoluteUrl(PARTNER_PATHS.en),
   };
+  const ownerLanguages = {
+    fr: absoluteUrl(OWNER_PATHS.fr),
+    es: absoluteUrl(OWNER_PATHS.es),
+    en: absoluteUrl(OWNER_PATHS.en),
+  };
 
   return [
     { url: absoluteUrl("/"), lastModified: now, changeFrequency: "weekly", priority: 1 },
@@ -42,5 +48,15 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.4,
       alternates: { languages: partnerLanguages },
     })),
+    // Listed only once the owner pages are launched (see OWNER_PAGES_LIVE).
+    ...(OWNER_PAGES_LIVE
+      ? Object.values(ownerLanguages).map((url) => ({
+          url,
+          lastModified: now,
+          changeFrequency: "monthly" as const,
+          priority: 0.6,
+          alternates: { languages: ownerLanguages },
+        }))
+      : []),
   ];
 }

@@ -5,6 +5,7 @@ import CookieSettingsButton from "./CookieSettingsButton";
 import { InstagramIcon } from "./InstagramIcon";
 import Logo from "./Logo";
 import { getPageSections, getSiteSettings, str, strList } from "@/lib/cms";
+import { OWNER_PAGES_LIVE, OWNER_PATHS, type OwnerLang } from "@/lib/owner-pages";
 import { partnerPath } from "@/lib/partner-pages";
 
 // Hrefs are fixed; the visible labels can be overridden from the admin panel
@@ -30,6 +31,11 @@ export default async function Footer({ language }: { language: string }) {
       label: exploreLabels[i] ?? link.label,
     })),
     { href: partnerPath(language), label: "Partner agencies" },
+    // Kept discreet in the footer only, as the client's brief asks, so the
+    // guest booking path stays the priority. Hidden until launch.
+    ...(OWNER_PAGES_LIVE
+      ? [{ href: OWNER_PATHS[language as OwnerLang] ?? OWNER_PATHS.en, label: "Owners" }]
+      : []),
   ];
   const neighborhoods = strList(footer, "neighborhoods", NEIGHBORHOODS);
 
