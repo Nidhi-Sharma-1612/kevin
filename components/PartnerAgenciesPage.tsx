@@ -55,6 +55,13 @@ export async function partnerMetadata(lang: PartnerLang): Promise<Metadata> {
       url: PARTNER_PATHS[lang],
       images: ["/partners/terraza-vista-mar.jpg"],
     },
+    // Otherwise the site-wide English defaults from the root layout apply.
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: ["/partners/terraza-vista-mar.jpg"],
+    },
   };
 }
 

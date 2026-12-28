@@ -8,15 +8,16 @@ import {
   OWNER_PATHS,
   type OwnerLang,
 } from "@/lib/owner-pages";
+import CookieSettingsButton from "@/components/CookieSettingsButton";
 import { montserrat, openSans } from "./fonts";
 import OwnerEstimateForm from "./OwnerEstimateForm";
 import OwnerHeroVideo from "./OwnerHeroVideo";
 import RichText from "./RichText";
 
 // Landing page for property owners, rebuilt from the client's handoff pack
-// (layout, texts, images and section order as in their HTML mock-up). The
-// site's own header stays on top; the page's section links sit in a sticky
-// bar below it.
+// (layout, texts, images and section order as in their HTML mock-up). It's
+// standalone like their design: its own header and footer, with the site's
+// hidden on these routes (components/SiteChrome.tsx).
 
 const IMG = "/owners/images/";
 
@@ -35,6 +36,13 @@ export function ownerMetadata(lang: OwnerLang): Metadata {
       type: "website",
       locale: { fr: "fr_FR", es: "es_ES", en: "en_GB" }[lang],
       url: OWNER_PATHS[lang],
+      images: [`${IMG}video-poster-${lang}.jpg`],
+    },
+    // Otherwise the site-wide English defaults from the root layout apply.
+    twitter: {
+      card: "summary_large_image",
+      title: c.meta.title,
+      description: c.description,
       images: [`${IMG}video-poster-${lang}.jpg`],
     },
     // Reviewable by URL, but kept out of search results until launch.
@@ -89,7 +97,11 @@ function BandHeader({ title, intro }: { title: string; intro: string }) {
 const h3 = "font-owner-heading text-[26px] font-bold text-owner-grey";
 const buttonYellow =
   "rounded-lg bg-owner-yellow font-bold text-owner-ink no-underline transition-colors hover:bg-[#f3a91d]";
-const SECTION_OFFSET = "scroll-mt-[136px]";
+// Clears the sticky header when jumping to a section (two rows below xl).
+const SECTION_OFFSET = "scroll-mt-[124px] xl:scroll-mt-[80px]";
+
+const LANGS: OwnerLang[] = ["fr", "es", "en"];
+const LANGUAGE_NAMES: Record<OwnerLang, string> = { fr: "Français", es: "Español", en: "English" };
 
 export default function OwnerLandingPage({ lang }: { lang: OwnerLang }) {
   const c = ownerContent(lang);
@@ -112,24 +124,66 @@ export default function OwnerLandingPage({ lang }: { lang: OwnerLang }) {
       translate="no"
       className={`notranslate ${montserrat.variable} ${openSans.variable} bg-white font-owner-body text-base leading-[1.6] text-owner-text`}
     >
-      {/* Section links, sticky under the site header */}
-      <nav
-        aria-label={{ fr: "Sections de la page", es: "Secciones de la página", en: "Page sections" }[lang]}
-        className="sticky top-18 z-40 border-b border-[#E6E9EB] bg-white"
-      >
-        <div className="mx-auto flex max-w-[1200px] items-center gap-4 px-6 py-3">
-          <div className="scrollbar-none -mx-1 flex flex-1 items-center gap-[22px] overflow-x-auto px-1 text-[15px] font-semibold whitespace-nowrap">
+      {/* The page's own sticky header, as in the client's design (the site
+          header is hidden on these pages). Below xl, the section links move
+          to a second, horizontally scrollable row. */}
+      <header className="sticky top-0 z-40 border-b border-[#E6E9EB] bg-white">
+        <div className="mx-auto flex max-w-[1200px] flex-wrap items-center gap-x-4 gap-y-2 px-6 py-3">
+          <a href="#top" className="flex items-center gap-3 no-underline">
+            <Image
+              src={`${IMG}logo-la-conciergerie-del-sol.png`}
+              alt="La Conciergerie Del Sol"
+              width={52}
+              height={50}
+              priority
+              className="h-[50px] w-[52px] object-contain"
+            />
+            {/* Icon only on phones, so logo, languages and button fit one row. */}
+            <span className="font-owner-heading text-lg leading-[1.1] font-extrabold text-owner-grey max-sm:hidden">
+              La Conciergerie
+              <br />
+              <span className="text-owner-gold">Del Sol</span>
+            </span>
+          </a>
+          <nav
+            aria-label={{ fr: "Sections de la page", es: "Secciones de la página", en: "Page sections" }[lang]}
+            className="order-last -mx-1 flex w-full items-center gap-[22px] overflow-x-auto px-1 pb-1 text-[15px] font-semibold whitespace-nowrap xl:order-none xl:ml-auto xl:w-auto xl:overflow-visible xl:pb-0"
+          >
             {sectionLinks.map((link) => (
               <a key={link.href} href={link.href} className="text-owner-ink no-underline hover:text-black">
                 {link.label}
               </a>
             ))}
+          </nav>
+          <div className="ml-auto flex items-center gap-3 xl:ml-0">
+            {/* Discreet language switch: each language is its own page. */}
+            <div
+              aria-label={{ fr: "Langue", es: "Idioma", en: "Language" }[lang]}
+              role="group"
+              className="flex items-center gap-1 text-sm font-semibold"
+            >
+              {LANGS.map((other) => (
+                <a
+                  key={other}
+                  href={OWNER_PATHS[other]}
+                  hrefLang={other}
+                  lang={other}
+                  aria-current={other === lang ? "page" : undefined}
+                  aria-label={LANGUAGE_NAMES[other]}
+                  className={`rounded px-1.5 py-1 no-underline ${
+                    other === lang ? "bg-owner-light text-owner-ink" : "text-owner-muted hover:text-owner-ink"
+                  }`}
+                >
+                  {other.toUpperCase()}
+                </a>
+              ))}
+            </div>
+            <a href={contactLink.href} className={`${buttonYellow} shrink-0 px-5 py-[11px] text-[15px]`}>
+              {contactLink.label}
+            </a>
           </div>
-          <a href={contactLink.href} className={`${buttonYellow} shrink-0 px-5 py-[11px] text-[15px]`}>
-            {contactLink.label}
-          </a>
         </div>
-      </nav>
+      </header>
 
       {/* Hero */}
       <section id="top" className={`bg-owner-ink ${SECTION_OFFSET}`}>
@@ -657,12 +711,14 @@ export default function OwnerLandingPage({ lang }: { lang: OwnerLang }) {
         </div>
       </section>
 
-      {/* The page's own footer band: legal links (shown as plain text until
-          those pages exist). The site footer follows below. */}
+      {/* The page's own footer: legal links, shown as plain text until those
+          pages exist. */}
       <footer className="bg-owner-ink text-sm text-owner-input">
         <div className="mx-auto flex max-w-[1200px] flex-wrap justify-between gap-4 px-6 py-7">
           <span>{c.footer.copyright}</span>
           <span className="flex flex-wrap gap-[18px]">
+            {/* Reopens the cookie choice; only shown once tracking is set up. */}
+            <CookieSettingsButton className="cursor-pointer text-owner-input underline" />
             {legalLinks.map((link) =>
               link.url ? (
                 <a key={link.label} href={link.url} className="text-owner-input underline">

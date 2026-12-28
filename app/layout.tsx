@@ -5,6 +5,7 @@ import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CookieConsent from "@/components/CookieConsent";
+import SiteChrome from "@/components/SiteChrome";
 import { getPageSections, getSiteSettings, str, strList } from "@/lib/cms";
 import { SITE_URL } from "@/lib/site-url";
 
@@ -85,16 +86,24 @@ export default async function RootLayout({
         <a href="#main-content" className="skip-link">
           Skip to content
         </a>
-        <Header
-          initialLanguage={initialLanguage}
-          logoUrl={settings?.logoUrl ?? null}
-          linkLabels={strList(navbar, "links", [], 3)}
-          ctaLabel={str(navbar, "ctaLabel", "Book your stay")}
-        />
-        <main id="main-content" className="pt-18">
+        <SiteChrome>
+          <Header
+            initialLanguage={initialLanguage}
+            logoUrl={settings?.logoUrl ?? null}
+            linkLabels={strList(navbar, "links", [], 3)}
+            ctaLabel={str(navbar, "ctaLabel", "Book your stay")}
+          />
+        </SiteChrome>
+        <main id="main-content">
+          {/* Room for the fixed site header. */}
+          <SiteChrome>
+            <div aria-hidden className="h-18" />
+          </SiteChrome>
           {children}
         </main>
-        <Footer language={initialLanguage} />
+        <SiteChrome>
+          <Footer language={initialLanguage} />
+        </SiteChrome>
         <CookieConsent />
       </body>
     </html>
